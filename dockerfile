@@ -28,5 +28,4 @@ RUN rm -rf photogenic photogenic.zip
 CMD ["/usr/sbin/httpd", "-D", "FOREGROUND"]
 
 # Expose Apache port
-EXPOSE 80
-
+EXPOSE 80 443
